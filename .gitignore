@@ -1,0 +1,29 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Coverage
+coverage/
+
+# macOS
+.DS_Store
+
+# Local env / secrets — never commit these
+*.env
+.env.*
+
+
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+android/.kotlin/
